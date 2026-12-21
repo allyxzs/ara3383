@@ -1,0 +1,33 @@
+{
+ "n": 3383,
+ "name": "Puzzles & Logic Challenge Generator",
+ "function": "generates deterministic logic puzzles challenges with score, time budget and a seed target",
+ "palette": "#c084fc",
+ "layout": "orbit",
+ "port": 33830,
+ "defaults": [
+  7.0,
+  3.0,
+  10.0,
+  2.0
+ ],
+ "result": [
+  792.0,
+  300.0,
+  20.0,
+  15.0
+ ],
+ "inputs": [
+  "Seed (any number)",
+  "Difficulty (1-5)",
+  "Questions",
+  "Minutes per question"
+ ],
+ "outputs": [
+  "Seed target",
+  "Max score",
+  "Time budget (min)",
+  "Points per minute"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 28 h24 a10 10 0 1 1 12 0 h24 v24 a10 10 0 1 0 0 12 v28 H34Z\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"7\"/></svg>"
+}
